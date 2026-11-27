@@ -1,0 +1,12 @@
+cat >> .gitignore <<'EOF'
+/gnatprove/
+/obj/
+/bin/
+/main
+/main.exe
+*.o
+*.ali
+*.bexch
+b__*.adb
+b__*.ads
+EOF
